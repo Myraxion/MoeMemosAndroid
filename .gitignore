@@ -105,3 +105,5 @@ lint/tmp/
 
 # Serena (Claude Code MCP server)
 .serena/
+
+.agents/
